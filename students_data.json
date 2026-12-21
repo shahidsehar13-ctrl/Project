@@ -1,0 +1,563 @@
+[
+    {
+        "id": 1001,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 88,
+            "Physics": 75,
+            "Chemistry": 77,
+            "English": 89,
+            "Computer Science": 60
+        },
+        "percentage": 77.8,
+        "grade": "A",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1002,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 0,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 15.0,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1003,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 0,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 15.0,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1004,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 0,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 15.0,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1005,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 0,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 15.0,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1006,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 0,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 15.0,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1007,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 0,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 15.0,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1008,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 0,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 15.0,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1009,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 0,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 15.0,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1010,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 0,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 15.0,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1011,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 0,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 15.0,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1012,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1013,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1014,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1015,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1016,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1017,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1018,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1019,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1020,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1021,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1022,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1023,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1024,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1025,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1026,
+        "name": "ALI",
+        "age": 18,
+        "class": "Class 9",
+        "email": "ali@example.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 54,
+            "Chemistry": 60,
+            "English": 88,
+            "Computer Science": 50
+        },
+        "percentage": 65.4,
+        "grade": "B",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1027,
+        "name": "HANIA",
+        "age": 18,
+        "class": "First Year",
+        "email": "hania iqbal@gmail.com",
+        "marks": {
+            "Mathematics": 88,
+            "Physics": 75,
+            "Chemistry": 77,
+            "English": 89,
+            "Computer Science": 60
+        },
+        "percentage": 77.8,
+        "grade": "A",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1028,
+        "name": "HANIA",
+        "age": 18,
+        "class": "First Year",
+        "email": "hania iqbal@gmail.com",
+        "marks": {
+            "Mathematics": 0,
+            "Physics": 0,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 0.0,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1029,
+        "name": "HANIA",
+        "age": 18,
+        "class": "First Year",
+        "email": "hania iqbal@gmail.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 67,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 28.4,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1030,
+        "name": "HANIA",
+        "age": 18,
+        "class": "First Year",
+        "email": "hania iqbal@gmail.com",
+        "marks": {
+            "Mathematics": 75,
+            "Physics": 70,
+            "Chemistry": 77,
+            "English": 82,
+            "Computer Science": 65
+        },
+        "percentage": 73.8,
+        "grade": "A",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1031,
+        "name": "wania",
+        "age": 18,
+        "class": "First Year",
+        "email": "wania@gmail.com",
+        "marks": {
+            "Mathematics": 0,
+            "Physics": 0,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 0.0,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1032,
+        "name": "wania",
+        "age": 18,
+        "class": "First Year",
+        "email": "wania@gmail.com",
+        "marks": {
+            "Mathematics": 0,
+            "Physics": 0,
+            "Chemistry": 0,
+            "English": 0,
+            "Computer Science": 0
+        },
+        "percentage": 0.0,
+        "grade": "F",
+        "date": "2026-12-21"
+    },
+    {
+        "id": 1033,
+        "name": "wania",
+        "age": 18,
+        "class": "First Year",
+        "email": "wania@gmail.com",
+        "marks": {
+            "Mathematics": 88,
+            "Physics": 79,
+            "Chemistry": 84,
+            "English": 89,
+            "Computer Science": 56
+        },
+        "percentage": 79.2,
+        "grade": "A",
+        "date": "2026-12-21"
+    }
+]
